@@ -24,7 +24,7 @@
 
 
 ## September 2
-* Connect user auth database to Google Maps API - **Kodi and Adrian**
+* Finish connection between forms and Google Maps API - **Kodi and Adrian**
 * Build task and job models - **Albert and Shanelle**
 * Generate seed data  - **All team members**
 
